@@ -1,0 +1,22 @@
+{
+  "name": "launchpage-contact",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker for handling launchpage.xyz contact form submissions",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "keywords": [
+    "cloudflare",
+    "worker",
+    "form",
+    "contact"
+  ],
+  "author": "The Codeero Group",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "^3.0.0"
+  }
+}

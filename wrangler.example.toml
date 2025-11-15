@@ -1,0 +1,37 @@
+name = "launchpage-contact"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# IMPORTANT: Replace with your Cloudflare account ID
+# Find at: https://dash.cloudflare.com/ -> Select your domain -> Overview (right sidebar)
+account_id = "your-account-id-here"
+
+# Custom domains (optional - uncomment to use)
+# [route]
+# pattern = "contact.yourdomain.com"
+# custom_domain = true
+
+# KV Namespace for storing form submissions
+# IMPORTANT: Create your KV namespace first:
+# wrangler kv:namespace create "SUBMISSIONS"
+# wrangler kv:namespace create "SUBMISSIONS" --preview
+# Then replace the IDs below
+[[kv_namespaces]]
+binding = "SUBMISSIONS"
+id = "your-production-kv-namespace-id"
+preview_id = "your-preview-kv-namespace-id"
+
+# Environment variables
+[vars]
+ENVIRONMENT = "production"
+# Comma-separated list of allowed origins for CORS
+# Supports wildcards (e.g., https://*.netlify.app)
+ALLOWED_ORIGINS = "https://yourdomain.com,http://localhost:3000,https://*.netlify.app"
+
+# Production environment
+[env.production]
+vars = { ENVIRONMENT = "production" }
+
+# Development environment
+[env.development]
+vars = { ENVIRONMENT = "development" }
