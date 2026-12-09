@@ -17,6 +17,7 @@
   "author": "The Codeero Group",
   "license": "MIT",
   "devDependencies": {
-    "wrangler": "^3.0.0"
+    "cf": "^1.0.0",
+    "wrangler": "^4.172.1"
   }
 }
