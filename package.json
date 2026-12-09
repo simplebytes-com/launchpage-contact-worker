@@ -4,8 +4,8 @@
   "description": "Cloudflare Worker for handling launchpage.xyz contact form submissions",
   "main": "src/index.js",
   "scripts": {
-    "dev": "wrangler dev",
-    "deploy": "wrangler deploy",
+    "dev": "cf dev",
+    "deploy": "cf deploy",
     "tail": "wrangler tail"
   },
   "keywords": [
